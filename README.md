@@ -1,5 +1,11 @@
 # Revival System - Sleep Place Editor
 
+> [!IMPORTANT]
+> **Merged into [Revival System](https://github.com/expand0501/revival-system) 1.2.0. This repository is archived.**
+> From Revival System 1.2.0 on, the editor is part of it: MCM > Revival System > "Sleep places", with one tab per
+> map. When you update to 1.2.0, remove this addon (your list file `<appdata>\revival_system\places.ltx` stays).
+> Until 1.2.0 is released, this addon's 1.0.0 keeps working with Revival System 1.0.0 to 1.1.0.
+
 An addon for [Revival System](https://github.com/expand0501/revival-system) (**S.T.A.L.K.E.R. Anomaly** /
 **G.A.M.M.A.**) by Expand.
 
@@ -44,6 +50,12 @@ use it commercially and keep the same license.
 ---
 
 ## Русский
+
+> [!IMPORTANT]
+> **Вошёл в [Систему спасения](https://github.com/expand0501/revival-system) 1.2.0. Репозиторий в архиве.**
+> Начиная с версии 1.2.0 редактор встроен в Систему спасения: MCM > Система спасения > "Места сна", по вкладке на
+> каждую карту. При обновлении до 1.2.0 удалите этот аддон (файл вашего списка `<appdata>\revival_system\places.ltx`
+> останется). Пока 1.2.0 не вышла, версия 1.0.0 этого аддона работает с Системой спасения 1.0.0-1.1.0.
 
 Аддон для [Системы спасения](https://github.com/expand0501/revival-system) (**S.T.A.L.K.E.R. Anomaly** /
 **G.A.M.M.A.**), автор Expand.

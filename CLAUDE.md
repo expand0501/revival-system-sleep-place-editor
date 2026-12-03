@@ -1,5 +1,10 @@
 # Revival System - Sleep Place Editor (addon) - author: Expand
 
+**Merged into Revival System 1.2.0 (2026-12-03, Expand):** the code lives on in
+`mods\revival-system\src\gamedata\scripts\revival_system_editor.script` (MCM tab "Sleep places" with one tab per map).
+This addon is obsolete; the notes below stay as the record of the MCM crash rules. GitHub README got the merge
+notice and the repository was archived (Expand, 2026-12-03; read-only, its 1.0.0 release stays downloadable).
+
 Addon of `mods\revival-system` (read its `CLAUDE.md` first). Installed as a second mod. All list logic (reading,
 writing `<appdata>\revival_system\places.ltx`, export, `locate`) is in the main mod's
 `revival_system_places.script` (field `API`, this addon needs >= 1); this addon is only the MCM menu and the teleport.
